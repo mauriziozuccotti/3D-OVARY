@@ -95,3 +95,7 @@ python <script_name.py>
 Each script includes:
 - Execution instructions
 - Input/output specifications
+
+---
+## Supplementary Data
+This file contains the numerical results underlying the graphs and charts presented in the main figures
